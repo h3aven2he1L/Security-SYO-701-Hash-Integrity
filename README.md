@@ -30,23 +30,23 @@ Demonstrate data integrity using SHA-256 hashing algorithm to verify file authen
 ## My Lab results: 
 
 ### demo.txt creation:
-<img width="1278" height="798" alt="Screenshot_25" src="https://github.com/user-attachments/assets/3b1d4afc-ae33-4d17-af83-636b1b666a89" />
+<img width="1278" height="798" alt="Screenshot_25" src="images/Screenshot_25.png" />
 
 
 ### Generating hash of demo.txt:
-<img width="1920" height="927" alt="Screenshot_26" src="https://github.com/user-attachments/assets/75ea9b94-e77f-40ac-a0c4-45b54640d3df" />
+<img width="1920" height="927" alt="Screenshot_26" src="images/Screenshot_26.png" />
 
 
 ### Modifying demo.txt:
-<img width="1920" height="936" alt="Screenshot_27" src="https://github.com/user-attachments/assets/3bc42d62-9ade-47be-81f9-fa2d68de45cc" />
+<img width="1920" height="936" alt="Screenshot_27" src="images/Screenshot_27.png" />
 
 
 ### Generating hash again for that modified demo.txt:
-<img width="1920" height="945" alt="Screenshot_28" src="https://github.com/user-attachments/assets/7af9a291-9a1a-429e-816c-ff568b8acb6c" />
+<img width="1920" height="945" alt="Screenshot_28" src="images/Screenshot_28.png" />
 
 
 ### Comparing both hashes:
-<img width="1920" height="946" alt="Screenshot_29" src="https://github.com/user-attachments/assets/0506b8a8-c603-4fab-a23b-aeede956fdd9" />
+<img width="1920" height="946" alt="Screenshot_29" src="images/Screenshot_29.png" />
 
 
 ## Key Points
